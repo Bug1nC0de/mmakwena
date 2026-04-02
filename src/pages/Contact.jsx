@@ -17,7 +17,7 @@ function Contact() {
     const body = encodeURIComponent(
       `Name: ${formData.name}\nEmail: ${formData.email}\nPhone: ${formData.phone}\nService: ${formData.service}\n\nMessage:\n${formData.message}`
     )
-    window.location.href = `mailto:mmakwena.projects@gmail.com?subject=${subject}&body=${body}`
+    window.location.href = `mailto:info@mmakwenaprojects.com?subject=${subject}&body=${body}`
     setSubmitted(true)
   }
 
@@ -61,7 +61,7 @@ function Contact() {
                 <div className="icon"><HiMail /></div>
                 <div>
                   <strong>Email</strong>
-                  <span>mmakwena.projects@gmail.com</span>
+                  <span>info@mmakwenaprojects.com</span>
                 </div>
               </div>
 
@@ -86,7 +86,7 @@ function Contact() {
               {submitted ? (
                 <div style={{ textAlign: 'center', padding: '40px 0' }}>
                   <h3 style={{ color: '#E88A1A', marginBottom: 12 }}>Thank You!</h3>
-                  <p>Your email client should have opened. If not, please email us directly at mmakwena.projects@gmail.com</p>
+                  <p>Your email client should have opened. If not, please email us directly at info@mmakwenaprojects.com</p>
                   <button
                     className="btn btn-primary"
                     onClick={() => setSubmitted(false)}

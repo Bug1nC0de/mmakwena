@@ -1,6 +1,8 @@
 import { Link } from 'react-router-dom'
 import { HiArrowRight, HiCheckCircle } from 'react-icons/hi'
-import { MdComputer, MdBusiness, MdAssessment } from 'react-icons/md'
+import ictImg from '../assets/Mmakwena/ict_consulting.jpg'
+import governanceImg from '../assets/Mmakwena/corporate governance.jpg'
+import advisoryImg from '../assets/Mmakwena/business-advisory-services.jpg'
 
 function ICTConsulting() {
   return (
@@ -33,7 +35,7 @@ function ICTConsulting() {
               </ul>
             </div>
             <div className="content-image">
-              <MdComputer />
+              <img src={ictImg} alt="ICT consulting services" />
             </div>
           </div>
         </div>
@@ -59,7 +61,7 @@ function ICTConsulting() {
               </ul>
             </div>
             <div className="content-image">
-              <MdBusiness />
+              <img src={governanceImg} alt="Corporate governance consulting" />
             </div>
           </div>
         </div>
@@ -84,7 +86,7 @@ function ICTConsulting() {
               </ul>
             </div>
             <div className="content-image">
-              <MdAssessment />
+              <img src={advisoryImg} alt="Business advisory services" />
             </div>
           </div>
         </div>

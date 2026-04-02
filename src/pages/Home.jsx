@@ -1,6 +1,13 @@
 import { Link } from 'react-router-dom'
-import { HiArrowRight, HiCheckCircle, HiEye, HiFlag, HiTruck, HiCog, HiDesktopComputer, HiOfficeBuilding } from 'react-icons/hi'
+import { HiArrowRight, HiCheckCircle, HiEye, HiFlag, HiTruck, HiDesktopComputer } from 'react-icons/hi'
 import { GiMining, GiEarthAmerica } from 'react-icons/gi'
+import mainImg from '../assets/Mmakwena/main.jpg'
+import excavatorImg from '../assets/Mmakwena/excavator.jpg'
+import adtImg from '../assets/Mmakwena/adt.webp'
+import sideTippersImg from '../assets/Mmakwena/side_tippers.jpg'
+import waterTankerImg from '../assets/Mmakwena/water_tanker.jpg'
+import screensImg from '../assets/Mmakwena/screens.jpg'
+import truckLineupImg from '../assets/Mmakwena/truck_lineup.jpg'
 
 function Home() {
   return (
@@ -27,9 +34,7 @@ function Home() {
           </div>
           <div className="hero-image">
             <div className="hero-image-wrapper">
-              <div className="hero-image-placeholder">
-                <GiMining />
-              </div>
+              <img src={mainImg} alt="Mmakwena Projects mining operations" />
             </div>
             <div className="hero-stat">
               <strong>Since 2015</strong>
@@ -75,7 +80,7 @@ function Home() {
               </div>
             </div>
             <div className="about-image">
-              <GiEarthAmerica />
+              <img src={truckLineupImg} alt="Mmakwena Projects truck fleet lineup" />
             </div>
           </div>
         </div>
@@ -159,17 +164,17 @@ function Home() {
           </div>
           <div className="equipment-grid">
             {[
-              'Excavators (30-120 Ton)',
-              "ADT's & Pickers",
-              'Side Tippers',
-              'Water Tankers',
-              'Screens & Material Handling',
+              { name: 'Excavators (30-120 Ton)', img: excavatorImg },
+              { name: "ADT's & Pickers", img: adtImg },
+              { name: 'Side Tippers', img: sideTippersImg },
+              { name: 'Water Tankers', img: waterTankerImg },
+              { name: 'Screens & Material Handling', img: screensImg },
             ].map(item => (
-              <div key={item} className="equipment-card">
+              <div key={item.name} className="equipment-card">
                 <div className="equipment-card-image">
-                  <HiCog />
+                  <img src={item.img} alt={item.name} />
                 </div>
-                <h4>{item}</h4>
+                <h4>{item.name}</h4>
               </div>
             ))}
           </div>

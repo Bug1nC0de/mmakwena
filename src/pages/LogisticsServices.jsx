@@ -1,6 +1,8 @@
 import { Link } from 'react-router-dom'
-import { HiArrowRight, HiCheckCircle, HiTruck } from 'react-icons/hi'
-import { MdEmojiTransportation, MdEvent, MdLocalShipping } from 'react-icons/md'
+import { HiArrowRight, HiCheckCircle } from 'react-icons/hi'
+import logisticsImg from '../assets/Mmakwena/logistics_trukcs.avif'
+import shuttleImg from '../assets/Mmakwena/shuttle.jpg'
+import eventsImg from '../assets/Mmakwena/events.jpg'
 
 function LogisticsServices() {
   return (
@@ -36,7 +38,7 @@ function LogisticsServices() {
               </ul>
             </div>
             <div className="content-image">
-              <MdLocalShipping />
+              <img src={logisticsImg} alt="Mmakwena logistics fleet" />
             </div>
           </div>
         </div>
@@ -61,7 +63,7 @@ function LogisticsServices() {
               </ul>
             </div>
             <div className="content-image">
-              <MdEmojiTransportation />
+              <img src={shuttleImg} alt="Mmakwena shuttle services" />
             </div>
           </div>
         </div>
@@ -86,7 +88,7 @@ function LogisticsServices() {
               </ul>
             </div>
             <div className="content-image">
-              <MdEvent />
+              <img src={eventsImg} alt="Mmakwena events management" />
             </div>
           </div>
         </div>

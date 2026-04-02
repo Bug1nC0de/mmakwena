@@ -1,7 +1,12 @@
 import { Link } from 'react-router-dom'
 import { HiArrowRight, HiCheckCircle } from 'react-icons/hi'
-import { GiMining, GiExplosiveMaterials, GiEarthCrack, GiRoad } from 'react-icons/gi'
-import { HiCog, HiTruck } from 'react-icons/hi'
+import { GiMining } from 'react-icons/gi'
+import miningServiceImg from '../assets/Mmakwena/mining-service.jpg'
+import excavatorImg from '../assets/Mmakwena/excavator.jpg'
+import adtImg from '../assets/Mmakwena/adt.webp'
+import sideTippersImg from '../assets/Mmakwena/side_tippers.jpg'
+import waterTankerImg from '../assets/Mmakwena/water_tanker.jpg'
+import screensImg from '../assets/Mmakwena/screens.jpg'
 
 function MiningServices() {
   const services = [
@@ -64,7 +69,7 @@ function MiningServices() {
               </ul>
             </div>
             <div className="content-image">
-              <GiMining />
+              <img src={miningServiceImg} alt="Mmakwena mining operations" />
             </div>
           </div>
         </div>
@@ -117,17 +122,17 @@ function MiningServices() {
           </div>
           <div className="equipment-grid">
             {[
-              'Excavators (30-120 Ton)',
-              "ADT's & Pickers",
-              'Side Tippers',
-              'Water Tankers',
-              'Screens & Material Handling',
+              { name: 'Excavators (30-120 Ton)', img: excavatorImg },
+              { name: "ADT's & Pickers", img: adtImg },
+              { name: 'Side Tippers', img: sideTippersImg },
+              { name: 'Water Tankers', img: waterTankerImg },
+              { name: 'Screens & Material Handling', img: screensImg },
             ].map(item => (
-              <div key={item} className="equipment-card">
+              <div key={item.name} className="equipment-card">
                 <div className="equipment-card-image">
-                  <HiCog />
+                  <img src={item.img} alt={item.name} />
                 </div>
-                <h4>{item}</h4>
+                <h4>{item.name}</h4>
               </div>
             ))}
           </div>

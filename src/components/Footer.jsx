@@ -32,9 +32,9 @@ function Footer() {
           <div>
             <h4>Contact</h4>
             <ul>
-              <li><HiPhone style={{ verticalAlign: 'middle', marginRight: 6, color: '#E88A1A' }} /> +27 78 237 3840</li>
-              <li><HiMail style={{ verticalAlign: 'middle', marginRight: 6, color: '#E88A1A' }} /> mmakwena.projects@gmail.com</li>
-              <li><HiLocationMarker style={{ verticalAlign: 'middle', marginRight: 6, color: '#E88A1A' }} /> South Africa</li>
+              <li style={{ display: 'flex', alignItems: 'center', gap: 6 }}><HiPhone style={{ flexShrink: 0, color: '#E88A1A' }} /> +27 78 237 3840</li>
+              <li style={{ display: 'flex', alignItems: 'center', gap: 6 }}><HiMail style={{ flexShrink: 0, color: '#E88A1A' }} /> <span style={{ wordBreak: 'break-all' }}>info@mmakwenaprojects.com</span></li>
+              <li style={{ display: 'flex', alignItems: 'center', gap: 6 }}><HiLocationMarker style={{ flexShrink: 0, color: '#E88A1A' }} /> South Africa</li>
             </ul>
           </div>
         </div>

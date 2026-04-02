@@ -149,7 +149,7 @@ img {
 .hero {
   margin-top: 70px;
   background: linear-gradient(135deg, var(--bg-light) 0%, #FFF3E0 100%);
-  padding: 80px 20px;
+  padding: 50px 20px;
   min-height: 70vh;
   display: flex;
   align-items: center;
@@ -304,7 +304,7 @@ img {
 
 /* Sections */
 .section {
-  padding: 80px 20px;
+  padding: 50px 20px;
 }
 
 .section-dark {
@@ -318,7 +318,7 @@ img {
 
 .section-header {
   text-align: center;
-  margin-bottom: 50px;
+  margin-bottom: 32px;
 }
 
 .section-header h2 {
@@ -410,9 +410,26 @@ img {
 
 /* Equipment Grid */
 .equipment-grid {
-  display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  display: flex;
+  flex-wrap: wrap;
   gap: 20px;
+  justify-content: center;
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+.equipment-card {
+  width: calc((100% - 40px) / 3);
+}
+
+@media (max-width: 768px) {
+  .equipment-grid {
+    max-width: 100%;
+  }
+
+  .equipment-card {
+    width: 100%;
+  }
 }
 
 .equipment-card {
@@ -430,11 +447,13 @@ img {
 
 .equipment-card-image {
   height: 160px;
-  background: linear-gradient(135deg, #f5f5f5, #e0e0e0);
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  font-size: 3rem;
+  overflow: hidden;
+}
+
+.equipment-card-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
 }
 
 .equipment-card h4 {
@@ -493,13 +512,13 @@ img {
   border-radius: 16px;
   overflow: hidden;
   aspect-ratio: 4/3;
-  background: linear-gradient(135deg, var(--primary-light), var(--primary));
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  font-size: 4rem;
-  color: white;
   box-shadow: 0 20px 40px rgba(0,0,0,0.1);
+}
+
+.about-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
 }
 
 @media (max-width: 768px) {
@@ -660,7 +679,7 @@ img {
 .page-header {
   margin-top: 70px;
   background: linear-gradient(135deg, var(--bg-dark) 0%, #2a2a2a 100%);
-  padding: 60px 20px;
+  padding: 40px 20px;
   text-align: center;
   color: white;
 }
@@ -684,7 +703,7 @@ img {
 
 /* Content Sections for Service Pages */
 .content-section {
-  padding: 60px 20px;
+  padding: 40px 20px;
 }
 
 .content-grid {
@@ -716,11 +735,12 @@ img {
   border-radius: 16px;
   overflow: hidden;
   aspect-ratio: 4/3;
-  background: linear-gradient(135deg, #f0f0f0, #e0e0e0);
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  font-size: 4rem;
+}
+
+.content-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
 }
 
 .feature-list {
@@ -756,7 +776,7 @@ img {
 /* CTA Section */
 .cta-section {
   background: linear-gradient(135deg, var(--primary) 0%, var(--primary-dark) 100%);
-  padding: 60px 20px;
+  padding: 40px 20px;
   text-align: center;
   color: white;
 }
@@ -791,12 +811,12 @@ img {
 .footer {
   background: var(--bg-dark);
   color: #ccc;
-  padding: 50px 20px 20px;
+  padding: 36px 20px 16px;
 }
 
 .footer-grid {
   display: grid;
-  grid-template-columns: 2fr 1fr 1fr 1fr;
+  grid-template-columns: 2fr 1fr 1fr 1.5fr;
   gap: 40px;
   margin-bottom: 40px;
 }
@@ -907,9 +927,15 @@ img {
 /* Service detail list */
 .service-detail-list {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  grid-template-columns: repeat(3, 1fr);
   gap: 16px;
   margin-top: 20px;
+}
+
+@media (max-width: 768px) {
+  .service-detail-list {
+    grid-template-columns: 1fr;
+  }
 }
 
 .service-detail-item {
